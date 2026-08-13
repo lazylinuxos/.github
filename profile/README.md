@@ -15,5 +15,5 @@ LazyLinux is a pre-configured Linux distribution based on [Void Linux](https://v
 LazyLinux is based on [Void Linux](https://voidlinux.org/) and follows the same licensing terms where applicable.
 
 <div>
-  <img src="https://raw.githubusercontent.com/lazylinuxos/lazylinuxos.github.io/refs/heads/main/assets/img/oin-member-2-0-stacked.png" width="150">
+  <img src="https://raw.githubusercontent.com/lazylinuxos/lazylinuxos.github.io/refs/heads/main/public/img/oin-member-2-0-stacked.png" width="150">
 </div>
